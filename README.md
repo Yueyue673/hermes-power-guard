@@ -2,9 +2,9 @@
 
 ![Hermes Power Guard — wait for Hermes work, show the countdown, then request sleep](assets/hero.svg)
 
-Hermes Power Guard puts Windows to sleep after Hermes has no observable work left. A chat reply that says the work is done is not enough.
+Power Guard waits for Hermes work to finish, shows a countdown you can cancel, then asks Windows to sleep. A final reply can arrive while a terminal, subagent, or other tracked task is still running.
 
-Each use needs one confirmation. If the focused Desktop project is already running, Power Guard follows that work immediately; otherwise it waits for the next task. It tells you what is still keeping the PC awake, and shows a countdown you can cancel before it asks Windows to sleep.
+Confirm once for each sleep request. If your focused Desktop project is busy, Power Guard starts tracking it immediately. Otherwise it waits for the next task. Open **Overview** to see what is keeping the PC awake.
 
 [Download latest](https://github.com/Yueyue673/hermes-power-guard/releases/latest) · [Install](#install) · [How it decides](#how-it-decides) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [中文](README.zh-CN.md)
 
@@ -27,12 +27,12 @@ Already cloned elsewhere? Run `python scripts/install.py`.
 
 Open **Power Guard** from the Desktop sidebar.
 
-- **Overview** shows the current conclusion, the evidence, the next event, and one primary action.
+- **Overview** shows what Power Guard is waiting for and what you can do next.
 - **Rules** controls what counts as finished and how long confirmation takes.
 - **Energy** controls the display, priority, and power plan while Hermes is still working.
 - **History** shows task results and state changes.
 
-Save the rule, then select **Enable this automatic sleep**. A running focused session is captured immediately. If the page has lost chat focus, the current scope is restored from Desktop's list of busy sessions. Unrelated old daemons are not counted as this campaign's work.
+Save your rule and select **Enable this automatic sleep**. If the chat has lost focus, Power Guard uses Desktop’s list of busy sessions to find the work it should track. Older, unrelated daemons stay outside that task.
 
 Inspection and simulation commands:
 
