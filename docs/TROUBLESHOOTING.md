@@ -2,7 +2,7 @@
 
 ## The PC has not slept
 
-Open **Overview** and read the current conclusion. Common blockers:
+Open **Overview** and find the message shown on your screen. The table explains what Power Guard is waiting for and when it will check again.
 
 | Message | Meaning | What happens next |
 |---|---|---|
@@ -18,7 +18,7 @@ Power Guard 0.4.0 could count the same process more than once and treated previe
 
 ## The plugin page says the backend is not loaded
 
-The Python plugin and Desktop UI are separate enable gates.
+Desktop needs both the Python plugin and the plugin page enabled. Check both switches in this order.
 
 1. Run:
    ```bash
